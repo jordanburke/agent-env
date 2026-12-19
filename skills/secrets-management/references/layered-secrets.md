@@ -83,7 +83,7 @@ devops/
 ├── .sops.env            # agent-env session keys
 ├── infra.yaml           # Shared infra secrets (SOPS-encrypted)
 ├── cquenced/infra.yaml  # Org-specific secrets (different Age key possible)
-└── civala/infra.yaml    # Org-specific secrets (different Age key possible)
+└── acme/infra.yaml    # Org-specific secrets (different Age key possible)
 ```
 
 The `.sops.yaml` uses path-based rules so each org can use a different Age key:
@@ -92,8 +92,8 @@ The `.sops.yaml` uses path-based rules so each org can use a different Age key:
 creation_rules:
   - path_regex: ^cquenced/.*\.yaml$
     age: <cquenced-key>
-  - path_regex: ^civala/.*\.yaml$
-    age: <civala-key>
+  - path_regex: ^acme/.*\.yaml$
+    age: <acme-key>
   - path_regex: ^infra\.yaml$
     age: <personal-key>
 ```

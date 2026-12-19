@@ -9,9 +9,9 @@ creation_rules:
   - path_regex: ^cquenced/.*\.yaml$
     age: >-
       age1examplekey_cquenced_replace_me
-  - path_regex: ^civala/.*\.yaml$
+  - path_regex: ^acme/.*\.yaml$
     age: >-
-      age1examplekey_civala_replace_me
+      age1examplekey_acme_replace_me
   - path_regex: ^sapientsai/.*\.yaml$
     age: >-
       age1examplekey_sapientsai_replace_me
